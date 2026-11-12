@@ -78,3 +78,10 @@ dependencies {
 
     implementation("androidx.biometric:biometric:1.1.0")
 }
+
+tasks.named("preBuild") {
+}
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
